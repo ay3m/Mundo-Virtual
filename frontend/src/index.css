@@ -45,7 +45,9 @@ button { cursor: pointer; border: none; }
 .hero {
   min-height: 390px;
   padding: 65px 9%;
-  background: linear-gradient(110deg, #101c35, #243e68);
+background:
+  linear-gradient(110deg, rgba(16, 28, 53, 0.65), rgba(36, 62, 104, 0.35)),
+  url('./assets/hero.png') center / cover no-repeat;
   color: white;
   display: flex;
   align-items: center;
@@ -189,4 +191,20 @@ footer small { color: #bdc9db; }
 .cart-controls button {
   cursor: pointer;
   padding: 5px 10px;
+}
+
+.product-image {
+  height: 210px;
+  overflow: hidden;
+  background: #f0f2f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
